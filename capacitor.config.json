@@ -1,0 +1,6 @@
+{
+  "appId": "com.noxledger.app",
+  "appName": "NoxLedger",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
